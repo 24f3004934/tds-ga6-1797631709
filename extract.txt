@@ -1,0 +1,4 @@
+import json
+import requests
+
+# Script instructions for automated chart data extraction.
