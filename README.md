@@ -1,1 +1,3 @@
-# tds-ga6-1797631709
+# TDS GA6 - The chart without a CSV
+
+Automated chart data extraction and submission report.
